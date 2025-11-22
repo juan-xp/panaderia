@@ -1,0 +1,70 @@
+<!-- ============================================================
+     MODAL DE REGISTRO
+     BOOTSTRAP COMPONENT: Modal
+     REQUISITO: Registro de usuarios con encriptación MD5
+     ============================================================ -->
+<div class="modal fade modal-premium" id="modal-registro" tabindex="-1" aria-labelledby="modalRegistroLabel"
+    aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header text-white">
+                <h5 class="modal-title" id="modalRegistroLabel">
+                    <i class="fas fa-user-plus me-2"></i> Crear Cuenta
+                </h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                    aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <form id="form-registro">
+                    <div class="mb-3">
+                        <label for="registro-nombre" class="form-label fw-bold">Nombre completo</label>
+                        <div class="input-group">
+                            <span class="input-group-text bg-light border-0"><i
+                                    class="fas fa-user text-muted"></i></span>
+                            <input type="text" class="form-control form-control-premium" id="registro-nombre"
+                                name="nombre" required placeholder="Juan Pérez">
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="registro-email" class="form-label fw-bold">Email</label>
+                        <div class="input-group">
+                            <span class="input-group-text bg-light border-0"><i
+                                    class="fas fa-envelope text-muted"></i></span>
+                            <input type="email" class="form-control form-control-premium" id="registro-email"
+                                name="email" required placeholder="tu@email.com">
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="registro-password" class="form-label fw-bold">Contraseña</label>
+                        <div class="input-group">
+                            <span class="input-group-text bg-light border-0"><i
+                                    class="fas fa-lock text-muted"></i></span>
+                            <input type="password" class="form-control form-control-premium" id="registro-password"
+                                name="password" required minlength="6" placeholder="Mínimo 6 caracteres">
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <label for="registro-password-confirm" class="form-label fw-bold">Confirmar
+                            contraseña</label>
+                        <div class="input-group">
+                            <span class="input-group-text bg-light border-0"><i
+                                    class="fas fa-lock text-muted"></i></span>
+                            <input type="password" class="form-control form-control-premium"
+                                id="registro-password-confirm" name="password_confirm" required minlength="6"
+                                placeholder="Repetir contraseña">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-premium w-100">
+                        Registrarse
+                    </button>
+                </form>
+                <div class="modal-footer-text">
+                    ¿Ya tienes cuenta?
+                    <a href="#" data-bs-toggle="modal" data-bs-target="#modal-login" data-bs-dismiss="modal">
+                        Inicia sesión aquí
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
